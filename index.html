@@ -324,6 +324,8 @@
   .skill .tile.t-html    {background:#e44d26}
   .skill .tile.t-quartus {background:#a52d40}
   .skill .tile.t-cadence {background:#bf2026}
+  .skill .tile.t-spectre {background:#7a1a2e}
+  .skill .tile.t-assura  {background:#3b2a4a}
   .skill .tile.t-kicad   {background:#314cb0}
   .skill .tile.t-modelsim{background:#222}
   .skill .tile.t-altium  {background:#a3c530}
@@ -687,7 +689,7 @@
   <div class="hero-copy">
     <p class="hero-greet">Hi, I am</p>
     <h1 class="hero-name">Felix&nbsp;Lu</h1>
-    <p class="hero-role">Computer Engineer</p>
+    <p class="hero-role">Digital IC &amp; VLSI Design</p>
     <div class="hero-socials">
       <a class="soc" href="mailto:felixlu4725@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.4-.5 7.6 5.6L19.6 6H4.4Zm15.6 1.7-7.4 5.45a1 1 0 0 1-1.2 0L4 7.7v9.8c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.7Z"/></svg>
@@ -715,7 +717,7 @@
   <div class="section-head">
     <span class="h-rect">About me</span>
     <p>
-      I build at the seam between hardware and software — embedded ML & systems, Human-Computer interaction, computer vision and digital design. 
+      I design digital integrated circuits, from transistor sizing and custom layout up to RTL and processor architecture. Before chip design I built embedded systems and sensing hardware, and I still like working where hardware meets software.
     </p>
     <a class="btn-line" href="https://github.com/felixlu4725?tab=repositories">Explore</a>
     <div class="sep" role="presentation"></div>
@@ -728,18 +730,8 @@
         <svg viewBox="0 0 64 64"><rect x="14" y="14" width="36" height="36" rx="3"/><rect x="22" y="22" width="20" height="20" rx="1"/><path d="M22 6v8M32 6v8M42 6v8M22 50v8M32 50v8M42 50v8M6 22h8M6 32h8M6 42h8M50 22h8M50 32h8M50 42h8"/></svg>
       </div>
       <div>
-        <h3>Embedded</h3>
-        <p>Firmware in C/C++ on STM32, ESP32 and SpeedyBee flight stacks. Real‑time data acquisition with FreeRTOS, sensor fusion, MAVLink, and custom JTAG/SWD bring‑up.</p>
-      </div>
-    </div>
-    <div class="focus">
-      <div class="focus-ico">
-        <!-- eye / vision -->
-        <svg viewBox="0 0 64 64"><path d="M4 32s10-16 28-16 28 16 28 16-10 16-28 16S4 32 4 32Z"/><circle cx="32" cy="32" r="8"/><circle cx="32" cy="32" r="2" fill="#000"/></svg>
-      </div>
-      <div>
-        <h3>Vision&nbsp;&amp; HCI</h3>
-        <p>OpenCV, MediaPipe, YOLO and DeepLabCut pipelines for gesture tracking, posture correction and cognitive‑state sensing in human‑computer interaction research.</p>
+        <h3>Custom&nbsp;IC&nbsp;&amp; VLSI</h3>
+        <p>Full custom design in Cadence Virtuoso: sizing with logical effort, memory and sense amplifier circuits, layout, DRC / LVS, parasitic extraction, and post layout timing and power closure in Spectre.</p>
       </div>
     </div>
     <div class="focus">
@@ -748,8 +740,18 @@
         <svg viewBox="0 0 64 64"><path d="M4 44h8v-24h8v24h8v-12h8v12h8v-24h8v24h12"/><path d="M4 56h56" stroke-dasharray="2 4"/></svg>
       </div>
       <div>
-        <h3>Digital&nbsp;Design</h3>
-        <p>SystemVerilog from datapath to tape‑in: 2‑wide superscalar RISC pipelines, register‑forwarding, dispatch queues, timing closure and Quartus / ModelSim flows.</p>
+        <h3>RTL&nbsp;&amp; Architecture</h3>
+        <p>SystemVerilog from datapath to timing closure: 2‑wide superscalar RISC pipelines, register forwarding, dispatch queues, and Quartus / ModelSim flows.</p>
+      </div>
+    </div>
+    <div class="focus">
+      <div class="focus-ico">
+        <!-- board / embedded -->
+        <svg viewBox="0 0 64 64"><rect x="8" y="14" width="48" height="36" rx="3"/><rect x="16" y="22" width="14" height="12" rx="1"/><path d="M38 24h10M38 30h10M16 42h32"/></svg>
+      </div>
+      <div>
+        <h3>Embedded&nbsp;&amp; Sensing</h3>
+        <p>Firmware in C/C++ on STM32 and ESP32 with FreeRTOS, real‑time data acquisition, sensor fusion, and custom JTAG / SWD bring‑up for research and product prototypes.</p>
       </div>
     </div>
   </div>
@@ -765,10 +767,10 @@
     <div class="skill-group">
       <div class="label">Languages</div>
       <div class="skill-row">
-        <div class="skill"><div class="tile t-c"><img src="https://cdn.simpleicons.org/c/ffffff" alt="" /></div><div class="name">C</div></div>
-        <div class="skill"><div class="tile t-cpp"><img src="https://cdn.simpleicons.org/cplusplus/ffffff" alt="" /></div><div class="name">C++</div></div>
         <div class="skill"><div class="tile t-vlog"><div class="glyph sm">Verilog</div></div><div class="name">Verilog</div></div>
         <div class="skill"><div class="tile t-sv"><div class="glyph sm">SV</div></div><div class="name">SystemVerilog</div></div>
+        <div class="skill"><div class="tile t-c"><img src="https://cdn.simpleicons.org/c/ffffff" alt="" /></div><div class="name">C</div></div>
+        <div class="skill"><div class="tile t-cpp"><img src="https://cdn.simpleicons.org/cplusplus/ffffff" alt="" /></div><div class="name">C++</div></div>
         <div class="skill"><div class="tile t-py"><img src="https://cdn.simpleicons.org/python/ffffff" alt="" /></div><div class="name">Python</div></div>
         <div class="skill"><div class="tile t-matlab"><div class="glyph">M</div></div><div class="name">MATLAB</div></div>
         <div class="skill"><div class="tile t-asm"><div class="glyph sm">ASM</div></div><div class="name">Assembly</div></div>
@@ -779,9 +781,11 @@
     <div class="skill-group">
       <div class="label">Tools</div>
       <div class="skill-row">
+        <div class="skill"><div class="tile t-cadence"><div class="glyph sm">Virtuoso</div></div><div class="name">Cadence Virtuoso</div></div>
+        <div class="skill"><div class="tile t-spectre"><div class="glyph sm">Spectre</div></div><div class="name">Spectre</div></div>
+        <div class="skill"><div class="tile t-assura"><div class="glyph sm">Assura</div></div><div class="name">DRC / LVS / PEX</div></div>
         <div class="skill"><div class="tile t-quartus"><div class="glyph sm">Quartus</div></div><div class="name">Quartus</div></div>
         <div class="skill"><div class="tile t-modelsim"><div class="glyph sm">M‑Sim</div></div><div class="name">ModelSim</div></div>
-        <div class="skill"><div class="tile t-cadence"><div class="glyph sm">Cadence</div></div><div class="name">Cadence</div></div>
         <div class="skill"><div class="tile t-kicad"><img src="https://cdn.simpleicons.org/kicad/ffffff" alt="" /></div><div class="name">KiCAD</div></div>
         <div class="skill"><div class="tile t-altium"><div class="glyph sm">Altium</div></div><div class="name">Altium</div></div>
         <div class="skill"><div class="tile t-fusion"><img src="https://cdn.simpleicons.org/autodesk/ffffff" alt="" /></div><div class="name">Fusion 360</div></div>
@@ -819,6 +823,7 @@
   <div class="filter" role="tablist">
     <ul>
       <li class="active"><button data-filter="all">All</button></li>
+      <li><button data-filter="vlsi">VLSI</button></li>
       <li><button data-filter="hw">Hardware</button></li>
       <li><button data-filter="sw">Software</button></li>
       <li><button data-filter="research">Research</button></li>
@@ -826,8 +831,22 @@
   </div>
 
   <div class="portfolio-grid" id="portfolio-grid">
+    <!-- SRAM -->
+    <article class="proj" data-tag="hw vlsi" style="--bg:url('images/sram_layout.png')">
+      <div class="scrim"></div>
+      <div class="img"></div>
+      <div class="veil">
+        <p class="kicker">Cadence Virtuoso, 45 nm</p>
+        <h3 class="title">256&nbsp;×&nbsp;16&nbsp;SRAM</h3>
+        <p class="desc">Full custom 4,096 bit memory, from bitcell to DRC / LVS clean layout. 24 FO4 cycle, 1.985 mW and 4,986 µm² measured on the extracted layout.</p>
+        <div class="row">
+          <a class="btn-line invert" href="https://github.com/felixlu4725/sram-256x16-45nm">GitHub</a>
+        </div>
+      </div>
+    </article>
+
     <!-- 1 -->
-    <article class="proj" data-tag="hw" style="--bg:url('images/cpu_combined_cropped.png')">
+    <article class="proj" data-tag="hw vlsi" style="--bg:url('images/cpu_combined_cropped.png')">
       <div class="scrim"></div>
       <div class="img"></div>
       <div class="veil">
@@ -990,10 +1009,11 @@
         <div class="mark-text"><img src="images/cmu-wordmark-square-w-on-r.png" alt="" /></div>
       </div>
       <div class="container">
-        <div class="strip-meta">Incoming · M.S. Electrical &amp; Computer Engineering</div>
+        <div class="strip-meta">2026 to present · M.S. Electrical &amp; Computer Engineering</div>
         <h2>Currently @ CMU</h2>
         <p>
-          Incoming M.S. in Electrical &amp; Computer Engineering at Carnegie Mellon University with concetration in digital chip design and VLSI.
+          M.S. in Electrical &amp; Computer Engineering at Carnegie Mellon University, concentrating in digital chip design and VLSI.
+          Coursework includes 18‑622 Digital Integrated Circuit Design, where the final project was a full custom SRAM taken from bitcell to extracted layout.
         </p>
       </div>
     </section>
@@ -1056,7 +1076,7 @@
   <div class="section-head">
     <span class="h-rect">Contact</span>
     <p>
-      Open to research collaborations, embedded / FPGA roles, and interesting engineering problems.
+      Open to digital IC and VLSI design roles, FPGA and embedded work, research collaborations, and interesting engineering problems.
     </p>
     <div class="sep" role="presentation"></div>
   </div>
