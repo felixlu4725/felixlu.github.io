@@ -687,7 +687,7 @@
   <div class="hero-copy">
     <p class="hero-greet">Hi, I am</p>
     <h1 class="hero-name">Felix&nbsp;Lu</h1>
-    <p class="hero-role">Computer Engineer</p>
+    <p class="hero-role">VLSI &amp; Digital Design Engineer</p>
     <div class="hero-socials">
       <a class="soc" href="mailto:felixlu4725@gmail.com" aria-label="Email">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11A2.5 2.5 0 0 1 19.5 20h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.4-.5 7.6 5.6L19.6 6H4.4Zm15.6 1.7-7.4 5.45a1 1 0 0 1-1.2 0L4 7.7v9.8c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V7.7Z"/></svg>
@@ -715,7 +715,7 @@
   <div class="section-head">
     <span class="h-rect">About me</span>
     <p>
-      I build at the seam between hardware and software — embedded ML & systems, Human-Computer interaction, computer vision and digital design. 
+      I design silicon from architecture to layout — full-custom VLSI, digital design in SystemVerilog, and the embedded systems, ML and HCI work that runs on top.
     </p>
     <a class="btn-line" href="https://github.com/felixlu4725?tab=repositories">Explore</a>
     <div class="sep" role="presentation"></div>
@@ -728,18 +728,8 @@
         <svg viewBox="0 0 64 64"><rect x="14" y="14" width="36" height="36" rx="3"/><rect x="22" y="22" width="20" height="20" rx="1"/><path d="M22 6v8M32 6v8M42 6v8M22 50v8M32 50v8M42 50v8M6 22h8M6 32h8M6 42h8M50 22h8M50 32h8M50 42h8"/></svg>
       </div>
       <div>
-        <h3>Embedded</h3>
-        <p>Firmware in C/C++ on STM32, ESP32 and SpeedyBee flight stacks. Real‑time data acquisition with FreeRTOS, sensor fusion, MAVLink, and custom JTAG/SWD bring‑up.</p>
-      </div>
-    </div>
-    <div class="focus">
-      <div class="focus-ico">
-        <!-- eye / vision -->
-        <svg viewBox="0 0 64 64"><path d="M4 32s10-16 28-16 28 16 28 16-10 16-28 16S4 32 4 32Z"/><circle cx="32" cy="32" r="8"/><circle cx="32" cy="32" r="2" fill="#000"/></svg>
-      </div>
-      <div>
-        <h3>Vision&nbsp;&amp; HCI</h3>
-        <p>OpenCV, MediaPipe, YOLO and DeepLabCut pipelines for gesture tracking, posture correction and cognitive‑state sensing in human‑computer interaction research.</p>
+        <h3>VLSI</h3>
+        <p>Full‑custom IC design in Cadence Virtuoso — an 8‑bit current‑steering DAC taped out in TSMC 65 nm and a 256×16 SRAM macro in GPDK045, from schematic through DRC / LVS‑clean layout.</p>
       </div>
     </div>
     <div class="focus">
@@ -750,6 +740,16 @@
       <div>
         <h3>Digital&nbsp;Design</h3>
         <p>SystemVerilog from datapath to tape‑in: 2‑wide superscalar RISC pipelines, register‑forwarding, dispatch queues, timing closure and Quartus / ModelSim flows.</p>
+      </div>
+    </div>
+    <div class="focus">
+      <div class="focus-ico">
+        <!-- circuit board icon -->
+        <svg viewBox="0 0 64 64"><rect x="8" y="8" width="48" height="48" rx="4"/><circle cx="20" cy="20" r="3"/><circle cx="44" cy="44" r="3"/><path d="M23 20h14v10M44 41V30h-9M20 23v14h10"/><circle cx="44" cy="20" r="3"/><path d="M44 23v4"/></svg>
+      </div>
+      <div>
+        <h3>Embedded</h3>
+        <p>Firmware in C/C++ on STM32, ESP32 and SpeedyBee flight stacks. Real‑time data acquisition with FreeRTOS, sensor fusion, MAVLink, and custom JTAG/SWD bring‑up.</p>
       </div>
     </div>
   </div>
@@ -779,9 +779,9 @@
     <div class="skill-group">
       <div class="label">Tools</div>
       <div class="skill-row">
+        <div class="skill"><div class="tile t-cadence"><div class="glyph sm">Cadence</div></div><div class="name">Cadence Virtuoso</div></div>
         <div class="skill"><div class="tile t-quartus"><div class="glyph sm">Quartus</div></div><div class="name">Quartus</div></div>
         <div class="skill"><div class="tile t-modelsim"><div class="glyph sm">M‑Sim</div></div><div class="name">ModelSim</div></div>
-        <div class="skill"><div class="tile t-cadence"><div class="glyph sm">Cadence</div></div><div class="name">Cadence</div></div>
         <div class="skill"><div class="tile t-kicad"><img src="https://cdn.simpleicons.org/kicad/ffffff" alt="" /></div><div class="name">KiCAD</div></div>
         <div class="skill"><div class="tile t-altium"><div class="glyph sm">Altium</div></div><div class="name">Altium</div></div>
         <div class="skill"><div class="tile t-fusion"><img src="https://cdn.simpleicons.org/autodesk/ffffff" alt="" /></div><div class="name">Fusion 360</div></div>
@@ -819,6 +819,7 @@
   <div class="filter" role="tablist">
     <ul>
       <li class="active"><button data-filter="all">All</button></li>
+      <li><button data-filter="chip">Chip Design</button></li>
       <li><button data-filter="hw">Hardware</button></li>
       <li><button data-filter="sw">Software</button></li>
       <li><button data-filter="research">Research</button></li>
@@ -826,8 +827,36 @@
   </div>
 
   <div class="portfolio-grid" id="portfolio-grid">
+    <!-- 0a -->
+    <article class="proj" data-tag="chip hw" style="--bg:url('images/dac_floorplan.svg')">
+      <div class="scrim"></div>
+      <div class="img"></div>
+      <div class="veil">
+        <p class="kicker">TSMC 65 nm, full-custom layout</p>
+        <h3 class="title">8-bit&nbsp;DAC&nbsp;Tapeout</h3>
+        <p class="desc">Segmented current‑steering DAC taped out on a 1 mm × 1 mm TSMC 65 nm die — 280‑cell current array, unit cell 38% under area budget, DRC / LVS clean on every block.</p>
+        <div class="row">
+          <a class="btn-line invert" href="https://github.com/felixlu4725/cs-dac-8bit-tapeout">GitHub</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 0b -->
+    <article class="proj" data-tag="chip hw" style="--bg:url('images/sram_layout_top.png')">
+      <div class="scrim"></div>
+      <div class="img"></div>
+      <div class="veil">
+        <p class="kicker">GPDK045, Cadence Virtuoso</p>
+        <h3 class="title">256×16&nbsp;SRAM&nbsp;Macro</h3>
+        <p class="desc">4,096‑bit full‑custom SRAM — bitcell, decoders, StrongARM sense amps and control. 816 ps cycle (24 FO4), 1.99 mW, DRC / LVS clean, post‑layout verified across corners.</p>
+        <div class="row">
+          <a class="btn-line invert" href="https://github.com/felixlu4725/sram-256x16-45nm">GitHub</a>
+        </div>
+      </div>
+    </article>
+
     <!-- 1 -->
-    <article class="proj" data-tag="hw" style="--bg:url('images/cpu_combined_cropped.png')">
+    <article class="proj" data-tag="chip hw" style="--bg:url('images/cpu_combined_cropped.png')">
       <div class="scrim"></div>
       <div class="img"></div>
       <div class="veil">
@@ -993,7 +1022,7 @@
         <div class="strip-meta">Incoming · M.S. Electrical &amp; Computer Engineering</div>
         <h2>Currently @ CMU</h2>
         <p>
-          Incoming M.S. in Electrical &amp; Computer Engineering at Carnegie Mellon University with concetration in digital chip design and VLSI.
+          Incoming M.S. in Electrical &amp; Computer Engineering at Carnegie Mellon University with concentration in digital chip design and VLSI.
         </p>
       </div>
     </section>
@@ -1056,7 +1085,7 @@
   <div class="section-head">
     <span class="h-rect">Contact</span>
     <p>
-      Open to research collaborations, embedded / FPGA roles, and interesting engineering problems.
+      Open to VLSI / digital design roles, research collaborations, and interesting engineering problems.
     </p>
     <div class="sep" role="presentation"></div>
   </div>
