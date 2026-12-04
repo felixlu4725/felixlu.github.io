@@ -303,6 +303,11 @@
   }
   .skill:hover .tile{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.18)}
   .skill .tile svg{width:60%;height:60%}
+  .skill .tile svg.ico{
+    width:54%;height:54%;
+    stroke:#fff;fill:none;stroke-width:3;
+    stroke-linecap:round;stroke-linejoin:round;
+  }
   .skill .tile img{
     width:58%;height:58%;object-fit:contain;display:block;
     /* simpleicons CDN returns the requested color; no recolor needed */
@@ -342,6 +347,17 @@
   .skill .tile.t-mp      {background:#0097a7}
   .skill .tile.t-yolo    {background:#00bfa5}
   .skill .tile.t-cv      {background:#5c3ee8}
+  .skill .tile.t-tcl     {background:#3e5f8a}
+  .skill .tile.t-synopsys{background:#4f2d7f}
+  .skill .tile.t-calibre {background:#007a87}
+  .skill .tile.t-sta     {background:#37474f}
+  .skill .tile.t-spectre {background:#c95f10}
+  .skill .tile.t-ade     {background:#2e7d32}
+  .skill .tile.t-assura  {background:#3f51a3}
+  .skill .tile.t-quantus {background:#7d3c98}
+  .skill .tile.t-vcs     {background:#0277bd}
+  .skill .tile.t-genus   {background:#c2185b}
+  .skill .tile.t-xcelium {background:#00897b}
   .skill .name{
     font-family:"Montserrat",sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;
     text-transform:uppercase;color:#000;text-align:center;
@@ -549,6 +565,12 @@
     font-family:"Montserrat",sans-serif;font-weight:600;font-size:13px;
     line-height:1.35;color:#fff;
   }
+  /* CMU-themed variant of the disclosure (white accent on cardinal) */
+  .strip-cmu .courses-disclosure summary:hover{
+    background:#fff;border-color:#fff;color:#c41230;
+  }
+  .strip-cmu .course-card{border-left-color:#fff}
+  .strip-cmu .course-card .code{color:rgba(255,255,255,.75)}
   @media (max-width: 980px){
     .courses-disclosure .courses-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
@@ -669,6 +691,7 @@
   <a href="#skills">Skills</a>
   <a href="#portfolio">Portfolio</a>
   <a href="#education">Education</a>
+  <a href="Felix_Lu_Resume.pdf" target="_blank" rel="noopener">Resume</a>
   <a href="#contact" class="pill">Contact me</a>
 </nav>
 
@@ -681,6 +704,7 @@
     <a href="#skills">Skills</a>
     <a href="#portfolio">Portfolio</a>
     <a href="#education">Education</a>
+    <a href="Felix_Lu_Resume.pdf" target="_blank" rel="noopener">Resume</a>
     <a href="#contact" class="pill" style="background:#fff;color:#000;border-color:#fff">Contact me</a>
   </nav>
 
@@ -739,7 +763,7 @@
       </div>
       <div>
         <h3>Digital&nbsp;Design</h3>
-        <p>SystemVerilog from datapath to tape‑in: 2‑wide superscalar RISC pipelines, register‑forwarding, dispatch queues, timing closure and Quartus / ModelSim flows.</p>
+        <p>SystemVerilog from datapath to tape‑in: 2‑wide superscalar out‑of‑order RISC pipelines, register renaming and forwarding, and timing closure in Synopsys VCS / Design Compiler flows.</p>
       </div>
     </div>
     <div class="focus">
@@ -763,12 +787,74 @@
 
   <div class="skills">
     <div class="skill-group">
+      <div class="label">Custom IC &amp; Layout</div>
+      <div class="skill-row">
+        <div class="skill"><div class="tile t-cadence">
+          <!-- Virtuoso: overlapping mask-layer polygons with via cuts -->
+          <svg class="ico" viewBox="0 0 64 64"><rect x="8" y="24" width="26" height="30"/><rect x="26" y="10" width="28" height="24"/><rect x="28" y="27" width="6" height="6" fill="#fff" stroke="none"/><rect x="44" y="15" width="6" height="6" fill="#fff" stroke="none"/><path d="M8 40h12M14 54v-8"/></svg>
+        </div><div class="name">Cadence Virtuoso</div></div>
+        <div class="skill"><div class="tile t-spectre">
+          <!-- Spectre: analog transient waveform over baseline -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M6 32h52" stroke-dasharray="2 6" stroke-width="2"/><path d="M6 32C11 12 16 12 21 32S31 52 36 32 46 12 51 32"/></svg>
+        </div><div class="name">Spectre</div></div>
+        <div class="skill"><div class="tile t-ade">
+          <!-- ADE: corner-sweep curve family on axes -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M12 8v44h44"/><path d="M12 52C24 50 30 34 34 14"/><path d="M12 52C28 50 38 40 48 24"/><path d="M12 52C32 52 44 46 56 36"/></svg>
+        </div><div class="name">ADE</div></div>
+        <div class="skill"><div class="tile t-assura">
+          <!-- Assura: sign-off shield with check -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M32 6l20 8v15c0 13-9 21-20 27-11-6-20-14-20-27V14z"/><polyline points="22 31 29 38 42 22"/></svg>
+        </div><div class="name">Assura DRC / LVS</div></div>
+        <div class="skill"><div class="tile t-calibre">
+          <!-- Calibre: balance scale, netlist vs layout -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M32 12v38M22 50h20M10 18h44"/><circle cx="32" cy="14" r="4"/><path d="M12 18L5 34a8 8 0 0 0 15 0z"/><path d="M52 18l-8 16a8 8 0 0 0 15 0z"/></svg>
+        </div><div class="name">Calibre LVS</div></div>
+        <div class="skill"><div class="tile t-quantus">
+          <!-- Quantus: parasitic RC network -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M6 20h8l4-9 6 18 6-18 6 18 4-9h14"/><path d="M44 20v12M33 32h22M33 41h22M44 41v11"/></svg>
+        </div><div class="name">Quantus QRC</div></div>
+      </div>
+    </div>
+
+    <div class="skill-group">
+      <div class="label">RTL &amp; Verification</div>
+      <div class="skill-row">
+        <div class="skill"><div class="tile t-synopsys">
+          <!-- Design Compiler: AND gate -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M16 14h16a18 18 0 0 1 0 36H16z"/><path d="M4 24h12M4 40h12M50 32h10"/></svg>
+        </div><div class="name">Design Compiler</div></div>
+        <div class="skill"><div class="tile t-vcs">
+          <!-- VCS: digital square wave -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M6 46h8V18h12v28h12V18h12v28h8"/></svg>
+        </div><div class="name">Synopsys VCS</div></div>
+        <div class="skill"><div class="tile t-sta">
+          <!-- STA: stopwatch -->
+          <svg class="ico" viewBox="0 0 64 64"><circle cx="32" cy="36" r="20"/><path d="M32 36l10-11"/><path d="M26 7h12M32 7v9"/></svg>
+        </div><div class="name">Static Timing Analysis</div></div>
+        <div class="skill"><div class="tile t-genus">
+          <!-- Genus: netlist hierarchy -->
+          <svg class="ico" viewBox="0 0 64 64"><rect x="25" y="6" width="14" height="11"/><rect x="7" y="47" width="14" height="11"/><rect x="43" y="47" width="14" height="11"/><path d="M32 17v14M32 31H14v16M32 31h18v16"/></svg>
+        </div><div class="name">Cadence Genus</div></div>
+        <div class="skill"><div class="tile t-xcelium">
+          <!-- Xcelium: waveform viewer traces with cursor -->
+          <svg class="ico" viewBox="0 0 64 64"><path d="M6 24h10V10h12v14h12V10h18"/><path d="M6 54h6V40h12v14h12V40h22"/><path d="M40 6v52" stroke-dasharray="3 5" stroke-width="2"/></svg>
+        </div><div class="name">Xcelium</div></div>
+        <div class="skill"><div class="tile t-tcl">
+          <!-- TCL: shell prompt -->
+          <svg class="ico" viewBox="0 0 64 64"><polyline points="12 18 26 32 12 46"/><path d="M34 46h18"/></svg>
+        </div><div class="name">TCL Scripting</div></div>
+        <div class="skill"><div class="tile t-quartus"><div class="glyph sm">Quartus</div></div><div class="name">Quartus</div></div>
+        <div class="skill"><div class="tile t-modelsim"><div class="glyph sm">M‑Sim</div></div><div class="name">ModelSim</div></div>
+      </div>
+    </div>
+
+    <div class="skill-group">
       <div class="label">Languages</div>
       <div class="skill-row">
+        <div class="skill"><div class="tile t-sv"><div class="glyph sm">SV</div></div><div class="name">SystemVerilog</div></div>
+        <div class="skill"><div class="tile t-vlog"><div class="glyph sm">Verilog</div></div><div class="name">Verilog</div></div>
         <div class="skill"><div class="tile t-c"><img src="https://cdn.simpleicons.org/c/ffffff" alt="" /></div><div class="name">C</div></div>
         <div class="skill"><div class="tile t-cpp"><img src="https://cdn.simpleicons.org/cplusplus/ffffff" alt="" /></div><div class="name">C++</div></div>
-        <div class="skill"><div class="tile t-vlog"><div class="glyph sm">Verilog</div></div><div class="name">Verilog</div></div>
-        <div class="skill"><div class="tile t-sv"><div class="glyph sm">SV</div></div><div class="name">SystemVerilog</div></div>
         <div class="skill"><div class="tile t-py"><img src="https://cdn.simpleicons.org/python/ffffff" alt="" /></div><div class="name">Python</div></div>
         <div class="skill"><div class="tile t-matlab"><div class="glyph">M</div></div><div class="name">MATLAB</div></div>
         <div class="skill"><div class="tile t-asm"><div class="glyph sm">ASM</div></div><div class="name">Assembly</div></div>
@@ -777,11 +863,8 @@
     </div>
 
     <div class="skill-group">
-      <div class="label">Tools</div>
+      <div class="label">Embedded &amp; Tools</div>
       <div class="skill-row">
-        <div class="skill"><div class="tile t-cadence"><div class="glyph sm">Cadence</div></div><div class="name">Cadence Virtuoso</div></div>
-        <div class="skill"><div class="tile t-quartus"><div class="glyph sm">Quartus</div></div><div class="name">Quartus</div></div>
-        <div class="skill"><div class="tile t-modelsim"><div class="glyph sm">M‑Sim</div></div><div class="name">ModelSim</div></div>
         <div class="skill"><div class="tile t-kicad"><img src="https://cdn.simpleicons.org/kicad/ffffff" alt="" /></div><div class="name">KiCAD</div></div>
         <div class="skill"><div class="tile t-altium"><div class="glyph sm">Altium</div></div><div class="name">Altium</div></div>
         <div class="skill"><div class="tile t-fusion"><img src="https://cdn.simpleicons.org/autodesk/ffffff" alt="" /></div><div class="name">Fusion 360</div></div>
@@ -819,7 +902,6 @@
   <div class="filter" role="tablist">
     <ul>
       <li class="active"><button data-filter="all">All</button></li>
-      <li><button data-filter="chip">Chip Design</button></li>
       <li><button data-filter="hw">Hardware</button></li>
       <li><button data-filter="sw">Software</button></li>
       <li><button data-filter="research">Research</button></li>
@@ -828,7 +910,7 @@
 
   <div class="portfolio-grid" id="portfolio-grid">
     <!-- 0a -->
-    <article class="proj" data-tag="chip hw" style="--bg:url('images/sram_layout_top.png')">
+    <article class="proj" data-tag="hw" style="--bg:url('images/sram_layout_top.png')">
       <div class="scrim"></div>
       <div class="img"></div>
       <div class="veil">
@@ -842,7 +924,7 @@
     </article>
 
     <!-- 0b -->
-    <article class="proj" data-tag="chip hw" style="--bg:url('images/dac_floorplan.svg')">
+    <article class="proj" data-tag="hw" style="--bg:url('images/dac_floorplan.svg')">
       <div class="scrim"></div>
       <div class="img"></div>
       <div class="veil">
@@ -856,15 +938,15 @@
     </article>
 
     <!-- 1 -->
-    <article class="proj" data-tag="chip hw" style="--bg:url('images/cpu_combined_cropped.png')">
+    <article class="proj" data-tag="hw" style="--bg:url('images/cpu_combined_cropped.png')">
       <div class="scrim"></div>
       <div class="img"></div>
       <div class="veil">
-        <p class="kicker">SystemVerilog, FPGA</p>
-        <h3 class="title">Superscalar&nbsp;RISC&nbsp;CPU</h3>
-        <p class="desc">2‑wide superscalar LC2K processor with circular micro‑op dispatch, full register forwarding, dual‑slot hazard detection. Closed at 10.6 ns.</p>
+        <p class="kicker">SystemVerilog, Synopsys VCS / DC</p>
+        <h3 class="title">Out-of-Order&nbsp;RISC&nbsp;CPU</h3>
+        <p class="desc">Fully synthesizable 2‑wide superscalar LC2K processor with out‑of‑order execution, register renaming and full forwarding — 70 design points swept to 1.65 mm² and 23.5 mW at 11.7 ns.</p>
         <div class="row">
-          <a class="btn-line invert" href="#" onclick="return false">In&nbsp;progress</a>
+          <a class="btn-line invert" href="#" onclick="return false">Course&nbsp;project</a>
         </div>
       </div>
     </article>
@@ -1019,11 +1101,22 @@
         <div class="mark-text"><img src="images/cmu-wordmark-square-w-on-r.png" alt="" /></div>
       </div>
       <div class="container">
-        <div class="strip-meta">Incoming · M.S. Electrical &amp; Computer Engineering</div>
+        <div class="strip-meta">2026 — 2028 · M.S. Electrical &amp; Computer Engineering</div>
         <h2>Currently @ CMU</h2>
         <p>
-          Incoming M.S. in Electrical &amp; Computer Engineering at Carnegie Mellon University with concentration in digital chip design and VLSI.
+          M.S. student in Electrical &amp; Computer Engineering at Carnegie Mellon University, concentrating in digital chip design and VLSI.
         </p>
+        <details class="courses-disclosure">
+          <summary>
+            <span class="label">Relevant Courses</span>
+            <svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><polyline points="3 6 8 11 13 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="courses-grid">
+            <div class="course-card"><div class="code">18-422</div><div class="title">Digital Integrated Circuit Design</div></div>
+            <div class="course-card"><div class="code">18-420</div><div class="title">Design, Integration &amp; Tapeout of IoT Systems</div></div>
+            <div class="course-card"><div class="code">18-740</div><div class="title">Modern Computer Architecture &amp; Design</div></div>
+          </div>
+        </details>
       </div>
     </section>
 
